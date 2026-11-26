@@ -49,3 +49,7 @@ Validation for this revision includes R/PowerShell syntax checks, count consiste
 ## Grouped script paths
 
 See [Workflow.md](Workflow.md) and [Script_Index.md](Script_Index.md). Historical run inputs and manifests are unchanged. Code-path updates can change fingerprints; do not bypass a mismatch to resume a historical run. The pre-grouping script backup is local under `archive/reorganisation_20261124/scripts_before_grouping/`.
+
+## Separate drive handover
+
+The separate handover contains the complete data/ and output/ folders, keeping those paths inside ghana-crop-type-mapping_data-and-results_2026-11-26.zip. Extract them into the GitHub project root so they sit beside scripts/. The local archive is not part of this handover. Use the current repository scripts and saved results; exact continuation of historical runs remains subject to the fingerprint limitations above.

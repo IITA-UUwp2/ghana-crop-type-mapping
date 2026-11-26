@@ -36,11 +36,11 @@ IITA/
     └── tables/              # Aggregate counts and validation results
 ```
 
-`data/`, `output/` and `archive/` remain local and are ignored by Git. Historical training artifacts and working report versions retain their existing locations.
+`data/`, `output/` and `archive/` remain local and are ignored by Git.
 
 ## Status
 
-The embeddings experiment completed 45 model fits and 81 evaluations using Random Forest, XGBoost and linear SVM. Final fitting, reserved-test assessment, independent-data assessment and prediction mapping remain pending. The study-area map is complete. Sentinel experiments were deferred; they are not required to complete the embeddings report.
+The embeddings experiment completed 45 model fits and 81 evaluations using Random Forest, XGBoost and linear SVM. Final fitting, reserved-test assessment, independent-data assessment and prediction mapping remain pending. Sentinel experiments were deferred; they are not required to complete the embeddings report.
 
 ## Run from the project root
 
@@ -70,8 +70,4 @@ For modelling, read [the run guide](docs/Model_Run_Guide.md). Script 06 defaults
 
 ## Environment and historical runs
 
-The analysis used R 4.6.0 on Windows. Package versions are recorded, but there is no tested dependency lockfile. Original data are not automatically downloaded or included in this repository.
-
-Grouping changed code paths and some provenance strings. Existing models and manifests were left unchanged. Their fingerprint checks may reject a continuation with reorganised code. Do not rewrite historical manifests to bypass this; use the archived code for an exact continuation, or a new run version for a changed analysis. See the workflow documentation for the backup location.
-
-The repository includes code, documentation, reviewed reports, PNG figures and aggregate tables. Raw data, extracted predictors, fitted models and historical outputs are excluded. No open-source licence has been assigned; uploading does not grant an additional reuse licence. See [GitHub_Setup.md](docs/GitHub_Setup.md) for the upload commands.
+The analysis used R 4.6.0 on Windows. Package versions are listed in docs/Package_Versions.txt. Raw data, extracted predictors and fitted models are excluded from GitHub and supplied separately. See docs/Data_And_Reproducibility.md for required inputs.
