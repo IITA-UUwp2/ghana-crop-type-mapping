@@ -1,0 +1,19 @@
+﻿Parsed 49 R scripts successfully.
+R version 4.6.0 (2026-04-24 ucrt)
+
+
+data.table: 1.18.4
+sf: 1.1.2
+ggplot2: 4.0.3
+terra: 1.9.50
+mlr3: 1.8.0
+mlr3learners: 0.16.0
+mlr3tuning: 1.7.0
+mlr3pipelines: 0.12.0
+paradox: 1.0.1
+R6: 2.6.1
+ranger: 0.18.0
+xgboost: 3.2.1.1
+e1071: 1.7.17
+digest: 0.6.39
+parallelly: 1.48.0

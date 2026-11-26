@@ -1,0 +1,11 @@
+Complete appendix coverage and pagination audit
+Main report: 9 figures, including 1 spatial SVM confusion matrix.
+Appendix: 53 panels, including 38 full-class field-level embeddings confusion matrices.
+All 39 embeddings field confusion matrices are included across the two documents.
+No main-report figure image is repeated in the appendix (embedded-image hashes checked).
+All 51 appendix figure numbers and their A3/A7 subpanels are referenced from the main text.
+Appendix: 56 pages; main report: 15 pages. Page references verified using Microsoft Word.
+Non-reference main-report paragraphs were preserved; current figure images were refreshed.
+No model fitting, test assessment or source-data changes were performed.
+Backup: archive\report_updates\20261125_205453
+Page references were verified in Microsoft Word. If the appendix is edited, rerun this updater to refresh them.

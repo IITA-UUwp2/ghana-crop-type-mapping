@@ -1,0 +1,23 @@
+# Contract checks with fabricated probabilities only. No learner is fitted.
+library(data.table)
+source('scripts/lib/Mlr3_Training_Engine.R')
+source('scripts/lib/Development_Training_Workflow.R')
+source('scripts/lib/Postdevelopment_Workflow.R')
+cfg<-read_workflow_settings()
+stopifnot(!cfg$francis_approved,is.na(cfg$learner),is.na(cfg$final_class_budget))
+stopifnot(inherits(tryCatch(check_review_decisions(cfg),error=identity),'error'))
+fake<-list(predict_newdata=function(newdata) {
+  stopifnot(identical(names(newdata),'x'),is.numeric(newdata$x),all(is.na(newdata$x)))
+  list(prob=cbind(B=rep(.2,nrow(newdata)),A=rep(.8,nrow(newdata))))
+})
+final<-list(requested_features='x',fitted=list(learner=fake,classes=c('A','B'),features='x'))
+raw<-data.table(observation_id=c('p1','p2'),sample_id=c('f1','f2'),Year=2020L,
+  Classname=c('A','C'),x=c(NA_real_,Inf))
+p1<-predict_final_rows(final,raw,1:2,batch_size=1L)
+p2<-predict_final_rows(final,raw,1:2,batch_size=2L)
+stopifnot(identical(p1,p2),identical(colnames(p1),c('A','B')))
+pred<-transfer_prediction_tables(raw,1:2,p1)
+h<-native_reserved_helpers()
+m<-h$score_predictions(pred$field,c('A','B'))
+stopifnot(m$records==2L,m$accuracy==.5,'C' %in% rownames(m$confusion),sum(m$confusion)==2L)
+cat('PASS: pending-review gate; batched predictor conversion/class order; unknown reference classes remain scored. No fits or real predictions.\n')

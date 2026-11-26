@@ -1,0 +1,20 @@
+# Local research artifacts
+/data/
+/output/
+/archive/
+/scripts.zip
+
+# R session state, editor files and temporary files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj.user
+~$*
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example

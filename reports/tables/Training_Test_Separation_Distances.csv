@@ -1,0 +1,3 @@
+sample_id,partition,distance_m,nearest_test_id
+GH_2160,embargo,222.109300801394,GH_1224
+GH_2254,development,296.577916619896,GH_3223

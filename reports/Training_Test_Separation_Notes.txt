@@ -1,0 +1,28 @@
+Training / reserved-test separation example
+Anchor embargo field: GH_2160
+Selected by: deterministic visibility criterion among embargo fields within 250 m of test and 1 km of training
+Projected CRS: +proj=tmerc +lat_0=0 +lon_0=-1 +k=0.9996 +x_0=500000 +y_0=0 +datum=WGS84 +units=m +no_defs
+Visible polygons: Test 17; Embargo 6; Training 19
+Minimum distance across all retained training fields: 254.439992 m
+All embargo groups have at least one member within 250 m of a test polygon.
+Distances are polygon-to-polygon in the original split diagnostic CRS, not centroid distances.
+Field geometries are shown before inward buffering. Some embargo-group members can fall outside the zone.
+The pale zone can contain unlabelled land; it is not a continuous polygon of embargo fields.
+Suggested caption: Actual training, reserved-test and embargo field polygons in an illustrative 2 km-wide window. The pale zone and dashed boundary show the 250 m exclusion distance outside reserved-test fields. Dotted lines show measured polygon-to-polygon distances for one embargo field and one retained training field. Boundaries precede the 5 m inward buffer; embargo decisions apply to complete overlapping-field groups.
+Editable QGIS layers: data/interim/map/Training_Test_Separation_Example.gpkg
+No labels, partitions, models or test scores were changed.
+
+Suggested report placement: Appendix Figure A3(b), following the overall allocation map as A3(a). The Word documents have not been changed.
+
+To redraw from R, open the project root and run:
+source('scripts/reporting/09_Draw_Workflow_Overview.R')
+render_report_figure('separation')
+
+To select another example explicitly:
+render_report_figure('separation',anchor_id='GH_2160',half_width_m=1000)
+
+QGIS: add the field_partitions, test_exclusion_zone_250m and measured_distances layers from the GeoPackage. Categorise field_partitions using partition_label: Training #287D78; Test #E09D24; Embargo #8A6AA1. Place the exclusion-zone layer underneath the fields with a pale fill and dashed outline. map_extent records the figure window.
+
+Current figure output: reports/figures/Training_Test_Separation_Zoom.png (overwritten on every redraw).
+
+Included as Appendix Figure A3(b); see tables/Appendix_Figure_Index.csv for the current page.
