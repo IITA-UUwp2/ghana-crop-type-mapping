@@ -48,4 +48,4 @@ Validation for this revision includes R/PowerShell syntax checks, count consiste
 
 ## Grouped script paths
 
-See [Workflow.md](Workflow.md) and [Script_Index.md](Script_Index.md). The full old-to-new map is in [File_Reorganisation.csv](File_Reorganisation.csv). Historical run inputs and manifests are unchanged. Code-path updates can change fingerprints; do not bypass a mismatch to resume a historical run. The pre-grouping script backup is local under `archive/reorganisation_20261124/scripts_before_grouping/`.
+See [Workflow.md](Workflow.md) and [Script_Index.md](Script_Index.md). Historical run inputs and manifests are unchanged. Code-path updates can change fingerprints; do not bypass a mismatch to resume a historical run. The pre-grouping script backup is local under `archive/reorganisation_20261124/scripts_before_grouping/`.

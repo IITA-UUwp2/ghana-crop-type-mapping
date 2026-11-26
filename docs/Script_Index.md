@@ -87,4 +87,4 @@ Run entry scripts from the project root. Numbers preserve their connection to th
 
 The superseded Scripts 11 and 12 and rough.R remain in the ignored local archive. A complete original-script backup is under archive/reorganisation_20261124/scripts_before_grouping/. No source script was deleted.
 
-See [File_Reorganisation.csv](File_Reorganisation.csv) for every move.
+

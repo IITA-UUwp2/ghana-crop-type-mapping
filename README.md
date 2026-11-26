@@ -9,7 +9,6 @@ R and Google Earth Engine workflows for crop-type mapping with annual Google Sat
 - [Exact script index](docs/Script_Index.md)
 - [Data and reproducibility](docs/Data_And_Reproducibility.md)
 - [Package versions](docs/Package_Versions.txt)
-- [Old-to-new file locations](docs/File_Reorganisation.csv)
 
 ## Structure
 

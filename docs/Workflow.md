@@ -63,7 +63,7 @@ Reports use “training”. Historical identifiers and filenames containing `dev
 
 ## Reorganisation and historical fingerprints
 
-The old-to-new path map is in [File_Reorganisation.csv](File_Reorganisation.csv). The original script tree is preserved locally under `archive/reorganisation_20261124/scripts_before_grouping/`. Superseded report scripts are under `archive/scripts/superseded_reporting/`; the scratch script is under `archive/scripts/scratch/`.
+The original script tree is preserved locally under `archive/reorganisation_20261124/scripts_before_grouping/`. Superseded report scripts are under `archive/scripts/superseded_reporting/`; the scratch script is under `archive/scripts/scratch/`.
 
 Data files, models, partitions and run manifests were not moved or rewritten. Code fingerprints may change after path updates; never modify old manifests to force checkpoint reuse. Use archived code for an exact historical continuation, or choose a new run version for a changed analysis. No model training was performed during grouping.
 
